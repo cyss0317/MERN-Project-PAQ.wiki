@@ -1,4 +1,4 @@
-#Team Roles:
+#Team Roles:#
 
 **Team Lead** - Oscar
 
@@ -8,6 +8,7 @@
 
 **Frontend/Backend Asst.** - Jaycee
 
+#Workload Breakdown:#
 **User auth(client and business owner)** 1 day
 -Jaycee, Yun, and Oscar will get backend and user up as priority.
 
